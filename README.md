@@ -10,7 +10,7 @@
 
 
 ## 🌐 Socials(Connect Now):
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](linkedin.com/in/kushal-sarkar-b00834441) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kushalsarkar025@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-sarkar-b00834441) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kushalsarkar025@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
