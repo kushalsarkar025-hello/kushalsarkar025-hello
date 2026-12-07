@@ -9,8 +9,9 @@
  
 
 
-## 🌐 Socials :
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kushal-sarkar-b00834441) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kushalsarkar025@gmail.com) 
+## 🌐 Socials : 
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/kushal-sarkar-b00834441)&nbsp;&nbsp;&nbsp;[![email](https://skillicons.dev/icons?i=gmail)](mailto:kushalsarkar025@gmail.com) 
+
 
 <!-- Snake Game Repo View -->
 
