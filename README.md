@@ -1,6 +1,4 @@
-<div align="center">
-#  Hi 👋, I'm
-<br>
+ 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:00C9FF,50:7B2FF7,100:F107A3&text=Kushal_Sarkar&fontColor=ffffff&fontSize=54&fontAlignY=55&animation=twinkling&stroke=ffffff&strokeWidth=1" width="100%" alt="Animated header" />
 
 <div align="center">
