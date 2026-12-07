@@ -32,6 +32,13 @@
  <br></br>
  
 
- 
-<div align="center"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" /></div><div align="center">✨ Thanks You ✨
+<div align="center">
+
+<h2>🕯️ The Candle Meets the Dawn 🌄\</h2>
+
+<table>     <tr>       <td bgcolor="#161B22" align="center">         <br/>  <h3><font color="#F0C674">"I would be the candle that glows within the depths of her sadness..</font></h3>        <h3><font color="#F0C674">She would be the night of that sorrow, an endless span of time.</font></h3>         <br/>         <h3><font color="#F0C674">I ask not for the Night to end sooner, nor for the dawn to remember me.</font></h3>         <h3><font color="#F0C674">I shall burn for her until the day comes, even if the sunrise is the end of me."</font></h3>         <br/>         <p align="right"><b>— Kushal Sarkar</b></p>         <br/>       </td>     </tr>   </table>
+
+</div>
+
+</div>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:F107A3&height=120&section=footer&animation=twinkling" width="100%" alt="Animated footer" /></div>
